@@ -60,7 +60,8 @@ var css=[
 '@media (prefers-reduced-motion:reduce){#arqBub{animation:none}}'
 ].join('\n');
 var T=[],eyes=[],bub=null,txt=null,cur='';
-function name(){try{var u=window.Telegram&&window.Telegram.WebApp&&window.Telegram.WebApp.initDataUnsafe&&window.Telegram.WebApp.initDataUnsafe.user;return(u&&u.first_name)||''}catch(e){return''}}
+var __unameC;function savedName(){if(__unameC!==undefined)return __unameC;try{var s=JSON.parse(localStorage.getItem('tracker:v1')||'null');__unameC=(s&&s.uname&&String(s.uname).trim())||''}catch(e){__unameC=''}return __unameC}
+function name(){var sv=savedName();if(sv)return sv;try{var u=window.Telegram&&window.Telegram.WebApp&&window.Telegram.WebApp.initDataUnsafe&&window.Telegram.WebApp.initDataUnsafe.user;return(u&&u.first_name)||''}catch(e){return''}}
 function greet(n){var h=new Date().getHours(),g=h<5?'Не спишь':h<12?'Доброе утро':h<18?'Добрый день':'Добрый вечер';if(h<5)return n?g+', '+n+'?':g+'?';return n?g+', '+n:g}
 function list(){var n=name(),a=['Чем займёмся сегодня?','С чего начнём день?','Что сегодня двигаем?','Какая цель на сегодня?','Один шаг, и день пошёл','Загляни в привычки','Как дела с планом?','Что важнее всего сегодня?','Начнём с малого?','Что сделаем первым делом?'];a.push(greet(n));if(n)a.push('Здравствуй, '+n);return a}
 function today(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()}
