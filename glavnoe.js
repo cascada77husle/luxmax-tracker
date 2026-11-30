@@ -293,8 +293,8 @@ function realModel(){var s=S(),w=curWave(s),sp=spData(),t=today(),m={ex:false,w:
  var tl=[],tdn=m.tasks.filter(function(x){return x.done}).length,hdn=0;m.hab.forEach(function(r){if(r.cells[r.cells.length-1]==="d")hdn++});
  if(m.tasks.length)tl.push(["Задачи",Math.round(tdn/m.tasks.length*100),"tasks"]);
  if(m.hab.length)tl.push(["Привычки",Math.round(hdn/m.hab.length*100),"habits"]);
- if(sp.sets&&sp.sets[1])tl.push(["Спорт",Math.round(sp.sets[0]/sp.sets[1]*100),"sport"]);
- if(sp.food&&sp.food[1])tl.push(["Питание",Math.min(100,Math.round(sp.food[0]/sp.food[1]*100)),"apple"]);
+ if(w&&sp.sets&&sp.sets[1])tl.push(["Спорт",Math.round(sp.sets[0]/sp.sets[1]*100),"sport"]);
+ if(w&&sp.food&&sp.food[1])tl.push(["Питание",Math.min(100,Math.round(sp.food[0]/sp.food[1]*100)),"apple"]);
  m.tiles=tl.length?tl:null;
  return m}
 var CLK="arq:gl:cl",DEFCL={dyn:1};
