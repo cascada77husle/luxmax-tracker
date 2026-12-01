@@ -789,7 +789,7 @@ body{overscroll-behavior-y:none;padding-bottom:env(safe-area-inset-bottom)}
 
     <div style="position:sticky;top:0;z-index:30;background:var(--bg);padding:12px 0 10px;display:flex;align-items:center;gap:8px">
       <sc-if value="{{showBack}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{goBack}}" aria-label="Назад" title="Назад" style="cursor:pointer;width:40px;height:40px;border-radius:12px;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);padding:0;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button></sc-if>
-      <h1 style="margin:0;flex-shrink:0;font-family:'Archivo',system-ui,sans-serif;font-size:24px;font-weight:700;letter-spacing:-.02em;white-space:nowrap">{{pageTitle}}</h1>
+      <h1 style="margin:0;flex:0 1 auto;min-width:0;font-family:'Archivo',system-ui,sans-serif;font-size:24px;font-weight:700;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{pageTitle}}</h1>
       <button id="fzDn" type="button" aria-label="Уменьшить размер шрифта" title="Уменьшить размер шрифта" style="margin-left:8px">A−</button>
       <button id="fzUp" type="button" aria-label="Увеличить размер шрифта" title="Увеличить размер шрифта">A+</button>
       <div style="flex:1;min-width:0"></div>
