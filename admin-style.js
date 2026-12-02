@@ -7,6 +7,7 @@ var css=[
 'html .arqNav nav button.arqNb[aria-current="page"]{background:rgba(255,255,255,.075)!important;border-color:var(--line2)!important;color:var(--ink)!important;font-weight:700!important}',
 'html .arqNav nav button.arqNb[aria-current="page"] svg{color:var(--accent-text)!important}',
 '}',
+'html .wkHd [data-dc-tpl="278"]{width:46px!important;height:46px!important;min-width:46px!important;min-height:46px!important;box-shadow:0 6px 14px -8px rgba(0,0,0,.7)}',
 'html .wkHd .wkDt{display:flex!important;flex-direction:column;align-items:center;justify-content:center;width:64px;height:64px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid var(--line2);font-size:30px!important;line-height:1!important;padding:0!important;margin:0 4px 0 0!important}',
 'html .wkHd .wkDt::after{content:attr(data-wd);font:600 12px/1 Archivo,system-ui,sans-serif;color:var(--muted);margin-top:3px;letter-spacing:0;-webkit-text-fill-color:var(--muted)}',
 'html .wkHd [data-dc-tpl="280"]{border-left:1px solid var(--line2);padding-left:16px;gap:7px!important}',
